@@ -17,11 +17,12 @@ export default function PrivacyPage() {
     <main id="main" className="mx-auto max-w-4xl px-5 py-10 sm:px-10 sm:py-16">
       <Link href="/" className={linkStyle}>Home</Link>
       <h1 className="mb-5 mt-6 text-4xl font-medium leading-tight tracking-tight sm:text-5xl">Privacy &amp; website analytics</h1>
-      <p className="text-[15px] text-[#65675f]">Updated <time dateTime="2026-11-03">3 November 2026</time></p>
+      <p className="text-[15px] text-[#65675f]">Updated <time dateTime="2026-11-12">12 November 2026</time></p>
       <div className="mt-10 max-w-[70ch] space-y-10 text-base leading-relaxed sm:text-lg">
         <section>
           <h2 className={headingStyle}>Google Analytics</h2>
           <p>We use Google Analytics 4 to understand visits and improve our website. Our Google tag uses measurement ID G-FK4QX2QF54 and loads across the site. It sends usage information to Google, including page addresses, referring pages, browser and device information, and interactions collected according to our Analytics settings. Google Analytics can use first-party cookies to distinguish browsers and sessions and derive approximate location information.</p>
+          <p className="mt-4">On our Tibet Market guide, we record clicks on the Google Maps directions link to understand how often visitors use it.</p>
           <p className="mt-4">We do not add your enquiry text, name, email address or phone number to our analytics events. Avoid putting personal information into page addresses or search parameters, which may be included in page-view data.</p>
           <a href="https://policies.google.com/technologies/partner-sites" className={linkStyle}>How Google uses information from partner websites</a>
         </section>

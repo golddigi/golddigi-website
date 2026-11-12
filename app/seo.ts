@@ -12,9 +12,9 @@ export const publicPages = {
   },
   "/guides/tibet-market-bhiwadi": {
     kind: "guide",
-    title: "Tibet Market Bhiwadi: Correct Location & Map Directions",
+    title: "Tibet Market Bhiwadi | Map, Directions & Opening Hours",
     name: "Tibet Market Bhiwadi visitor guide",
-    description: "Find the correct Tibet Market Bhiwadi location at 28.20661, 76.82439. Open the updated map, get directions and avoid outdated directory locations.",
+    description: "Tibet Market Bhiwadi opening hours are 9 am to 9 pm. Find the market pin at 28.20661, 76.82439 and get Google Maps directions.",
   },
   "/about": {
     kind: "about",

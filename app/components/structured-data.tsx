@@ -49,8 +49,9 @@ export function StructuredData({ path }: { path: PublicPagePath }) {
 
   if (path === "/guides/tibet-market-bhiwadi") {
     Object.assign(graph[2], {
-      datePublished: "2026-11-02", dateModified: "2026-11-03",
+      datePublished: "2026-11-02", dateModified: "2026-11-12",
       about: { "@id": `${url}#market` },
+      breadcrumb: { "@id": `${url}#breadcrumb` },
       publisher: { "@id": organizationId },
     });
     graph.push({
@@ -59,7 +60,7 @@ export function StructuredData({ path }: { path: PublicPagePath }) {
       alternateName: ["Tibetan Market Bhiwadi", "Tibbati Market Bhiwadi"],
       geo: { "@type": "GeoCoordinates", latitude: 28.20661, longitude: 76.82439 },
       hasMap: "https://www.google.com/maps/search/?api=1&query=28.20661%2C76.82439",
-      description: "Current location supplied for Tibet Market Bhiwadi, Rajasthan. Previous directory locations are outdated.",
+      description: "Reported location of Tibet Market Bhiwadi, Rajasthan, based on a supplied map pin.",
     }, {
       "@type": "BreadcrumbList", "@id": `${url}#breadcrumb`,
       itemListElement: [
