@@ -1,4 +1,5 @@
 import Link from "next/link";
+import Script from "next/script";
 import { Header } from "../../components/header";
 import { Footer } from "../../components/footer";
 import { StructuredData } from "../../components/structured-data";
@@ -26,6 +27,12 @@ const questions = [
 export default function TibetMarketGuide() {
   return (
     <>
+      <Script
+        async
+        src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1804841240484868"
+        crossOrigin="anonymous"
+        strategy="afterInteractive"
+      />
       <StructuredData path="/guides/tibet-market-bhiwadi" />
       <a className="skip-link" href="#main">Skip to content</a>
       <Header />
