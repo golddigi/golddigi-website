@@ -1,12 +1,9 @@
 import type { CSSProperties, ReactNode } from "react";
+import Image from "next/image";
 
-export function BrandMark() {
+export function BrandMark({ size = 30 }: { size?: number }) {
   return (
-    <svg viewBox="0 0 32 32" fill="none" aria-hidden="true">
-      <g stroke="currentColor" strokeWidth="5">
-        <path d="M16 1v30M1 16h30M5.4 5.4l21.2 21.2M5.4 26.6 26.6 5.4" />
-      </g>
-    </svg>
+    <Image src="/icon.svg" alt="" width={size} height={size} unoptimized className="shrink-0" />
   );
 }
 

@@ -18,7 +18,7 @@ export function Footer() {
           <Link href="/privacy">Privacy &amp; analytics</Link>
           <Link href="/websites">Custom websites</Link>
           <Link href="/websites/bhiwadi">Website design in Bhiwadi</Link>
-          <Link href="/guides/tibet-market-bhiwadi">Tibet Market Bhiwadi guide</Link>
+          <Link href="/guides">Guides</Link>
           <Link href="/google-business-profile">Google Business Profile</Link>
           <Link href="/ai-automations">AI automations</Link>
           <Link href="/#business-setup">Business essentials</Link>

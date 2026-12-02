@@ -11,6 +11,7 @@ export function StructuredData({ path }: { path: PublicPagePath }) {
     {
       "@type": "Organization", "@id": organizationId,
       name: "Golddigi", url: `${siteUrl}/`,
+      logo: `${siteUrl}/golddigi-mark.png`,
       ...(page.kind === "about" ? {
         legalName: "GOLD DIGI",
         identifier: {

@@ -4,6 +4,12 @@ import { siteUrl } from "./site-config";
 // Register only complete, public pages here. Metadata and crawl discovery share
 // this list so unpublished city pages cannot accidentally enter the sitemap.
 export const publicPages = {
+  "/guides": {
+    kind: "guide",
+    title: "Local Visitor Guides for Bhiwadi & Tauru | Golddigi",
+    name: "Guides",
+    description: "Plan a visit to Tibet Market in Bhiwadi or Khatu Shyam Mandir in Tauru. Find maps, opening hours and tips before you leave.",
+  },
   "/privacy": {
     kind: "guide",
     title: "Privacy & Website Analytics | Golddigi",
@@ -15,6 +21,12 @@ export const publicPages = {
     title: "Tibet Market Bhiwadi | Map, Directions & Opening Hours",
     name: "Tibet Market Bhiwadi visitor guide",
     description: "Tibet Market Bhiwadi opening hours are 9 am to 9 pm. Find the market pin at 28.20661, 76.82439 and get Google Maps directions.",
+  },
+  "/khatu-shyam-mandir-tauru": {
+    kind: "guide",
+    title: "Khatu Shyam Mandir Tauru | Timings, Directions & Prasad",
+    name: "Khatu Shyam Mandir, Tauru Visitor Guide",
+    description: "Visit Khatu Shyam Mandir in Tauru near Bhiwadi. Get the Google Maps pin, check darshan hours, and find out where to park and buy prasad.",
   },
   "/about": {
     kind: "about",
