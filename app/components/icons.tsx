@@ -1,9 +1,9 @@
 import type { CSSProperties, ReactNode } from "react";
 import Image from "next/image";
 
-export function BrandMark({ size = 30 }: { size?: number }) {
+export function BrandMark() {
   return (
-    <Image src="/icon.svg" alt="" width={size} height={size} unoptimized className="shrink-0" />
+    <Image src="/golddigi%20logo.svg" alt="" width={30} height={30} unoptimized className="size-[30px] shrink-0 object-cover" />
   );
 }
 

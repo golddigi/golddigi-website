@@ -38,7 +38,7 @@ export function Header() {
     >
       <div className="header-inner section-wrap">
         <Link
-          className="brand"
+          className="brand [&>img]:size-9"
           href="/"
           aria-label="Golddigi home"
           onClick={() => setOpen(false)}

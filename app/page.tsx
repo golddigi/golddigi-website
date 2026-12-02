@@ -87,9 +87,6 @@ export default function Home() {
           aria-labelledby="hero-title"
         >
           <div className="hero-copy">
-            <p className="eyebrow hero-eyebrow">
-              <span className="status-dot" /> DIGITAL SERVICES. BUILT AROUND YOUR BUSINESS.
-            </p>
             <h1 id="hero-title">
               Websites.
               <br />
