@@ -1,5 +1,5 @@
 import { absolutePageUrl, publicPages, type PublicPagePath } from "../seo";
-import { siteContact, siteUrl } from "../site-config";
+import { siteContact, siteName, siteUrl } from "../site-config";
 
 export function StructuredData({ path }: { path: PublicPagePath }) {
   const page = publicPages[path];
@@ -10,10 +10,10 @@ export function StructuredData({ path }: { path: PublicPagePath }) {
   const graph: Record<string, unknown>[] = [
     {
       "@type": "Organization", "@id": organizationId,
-      name: "Golddigi", url: `${siteUrl}/`,
+      name: siteName, url: `${siteUrl}/`,
       logo: `${siteUrl}/golddigi%20logo.svg`,
+      legalName: siteName,
       ...(page.kind === "about" ? {
-        legalName: "GOLD DIGI",
         identifier: {
           "@type": "PropertyValue",
           propertyID: "Udyam registration number",
@@ -25,7 +25,7 @@ export function StructuredData({ path }: { path: PublicPagePath }) {
     },
     {
       "@type": "WebSite", "@id": websiteId,
-      url: `${siteUrl}/`, name: "Golddigi", inLanguage: "en",
+      url: `${siteUrl}/`, name: siteName, inLanguage: "en",
       publisher: { "@id": organizationId },
     },
     {

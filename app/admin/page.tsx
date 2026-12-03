@@ -1,7 +1,8 @@
 import type { Metadata } from "next";
+import { siteName } from "../site-config";
 
 export const metadata: Metadata = {
-  title: "CMS Dashboard | Golddigi",
+  title: `CMS Dashboard | ${siteName}`,
   robots: { index: false, follow: false },
 };
 

@@ -1,6 +1,6 @@
 # Brand asset sources
 
-These marks identify tools used in Golddigi projects. Their trademarks belong to their respective owners. Display does not imply partnership or certification.
+These marks identify tools used in Gold Digi projects. Their trademarks belong to their respective owners. Display does not imply partnership or certification.
 
 - Next.js: Vercel / Next.js brand asset.
 - Sanity: official `sanity-io/logos` repository, `src/sanityMonogram.tsx` and `src/colors.ts`.

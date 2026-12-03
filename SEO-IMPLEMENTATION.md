@@ -51,7 +51,7 @@ No Search Console connector is available in this session. Do not record invented
 
 Existing code supports GOOGLE_SITE_VERIFICATION and BING_SITE_VERIFICATION. Set actual issued tokens in the hosting environment; never invent tokens or expose credentials in commits. Verification alone does not establish indexation.
 
-Ubersuggest account rechecked: reports 3/3 used; project slot 1/1 occupied by Daksha. Preserved that project. Further keyword research and separate Golddigi tracking need available quota/capacity. No plan upgrade or purchase authorised or performed.
+Ubersuggest account rechecked: reports 3/3 used; project slot 1/1 occupied by Daksha. Preserved that project. Further keyword research and separate Gold Digi tracking need available quota/capacity. No plan upgrade or purchase authorised or performed.
 
 ## Review cadence
 

@@ -1,4 +1,4 @@
-# Golddigi SEO handoff
+# Gold Digi SEO handoff
 
 Latest implementation: see `SEO-IMPLEMENTATION.md` for the 1 November 2026 content changes, Ubersuggest keyword map, verification results and outstanding access dependencies. The older notes below are historical; owner naming was removed to follow the current AGENTS.md guidance.
 

@@ -52,7 +52,7 @@ export default function KhatuShyamMandirGuide() {
               <em className="text-[#9e351c]">Khatu Shyam Mandir, Tauru</em> Visitor Guide
             </h1>
             <p className="max-w-[65ch]">Khatu Shyam Mandir is on Rewari–Sohna Road in Tauru, Haryana, near Bhiwadi. Use the temple pin to plan your drive, check the midday darshan break, and decide what to do about prasad before you leave.</p>
-            <p className={`${caption} mt-3`}>Independent visitor guide by Golddigi</p>
+            <p className={`${caption} mt-3`}>Independent visitor guide by Gold Digi</p>
           </header>
 
           <div className="grid items-start gap-5 border-t border-[#deded5] py-5 sm:py-7 md:grid-cols-[minmax(0,1.35fr)_minmax(0,1fr)] md:gap-8">
@@ -127,7 +127,7 @@ export default function KhatuShyamMandirGuide() {
           <aside aria-labelledby="business-title" className="mt-6 rounded-xl bg-[#e7e9e0] p-6 sm:p-10">
             <h2 id="business-title" className={heading}>Run a business in Bhiwadi?</h2>
             <p className="max-w-[65ch]">We build business websites, manage Google Business Profiles, and set up automations to help you handle customer enquiries.</p>
-            <Link href="/" className="mt-4 inline-flex min-h-12 items-center justify-center rounded-md bg-[#24483e]! px-5 py-3 text-center text-base font-semibold text-white! hover:bg-[#19372f]! focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#9e351c]">Visit the Golddigi website</Link>
+            <Link href="/" className="mt-4 inline-flex min-h-12 items-center justify-center rounded-md bg-[#24483e]! px-5 py-3 text-center text-base font-semibold text-white! hover:bg-[#19372f]! focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#9e351c]">Visit the Gold Digi website</Link>
           </aside>
         </article>
       </main>

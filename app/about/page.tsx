@@ -3,6 +3,7 @@ import { Header } from "../components/header";
 import { Footer } from "../components/footer";
 import { StructuredData } from "../components/structured-data";
 import { pageMetadata } from "../seo";
+import { siteName } from "../site-config";
 
 export const metadata = pageMetadata("/about");
 
@@ -22,7 +23,7 @@ export default function AboutPage() {
         <section className="section-wrap grid gap-8 py-16 md:grid-cols-[1.2fr_1fr] md:items-end md:gap-16 md:py-24" aria-labelledby="about-title">
           <h1 id="about-title" className="max-w-3xl text-[clamp(2.75rem,6vw,5.5rem)] font-semibold leading-[1.06] tracking-[-0.03em] text-balance">About us.<br /><em>Practical digital work for your business.</em></h1>
           <div className="max-w-xl">
-            <p>We’re Golddigi, based in Bhiwadi and working with businesses remotely too. We build websites, manage Google Business Profiles and create automations for everyday enquiries and follow-ups.</p>
+            <p>We’re {siteName}, based in Bhiwadi and working with businesses remotely too. We build websites, manage Google Business Profiles and create automations for everyday enquiries and follow-ups.</p>
             <p className="mt-5">Our work starts with a customer task: finding a service, checking a product or asking for a quote. We plan the pages and connections that help that task happen.</p>
             <a href="#what-we-do" className="mt-6 inline-flex min-h-11 items-center underline decoration-[#b63619] underline-offset-4">Explore our services</a>
           </div>
@@ -57,11 +58,11 @@ export default function AboutPage() {
         <section className="section-wrap grid gap-8 pt-16 md:grid-cols-[1fr_1.4fr] md:gap-16 md:pt-24" aria-labelledby="registration-title">
           <div>
             <h2 id="registration-title" className="text-3xl font-semibold tracking-[-0.02em] sm:text-4xl">Our business registration</h2>
-            <p className="mt-5 max-w-lg">We operate under the registered enterprise name Gold Digi. Our Udyam Registration Certificate records the enterprise as a micro enterprise with services as its major activity.</p>
+            <p className="mt-5 max-w-lg">Our Udyam Registration Certificate records the enterprise as a micro enterprise with services as its major activity.</p>
           </div>
           <div className="min-w-0 max-w-2xl">
             <dl className="grid gap-x-8 gap-y-5 sm:grid-cols-2">
-              <div><dt className="text-[15px] text-[#65675f]">Registered enterprise</dt><dd className="mt-1 font-semibold">GOLD DIGI</dd></div>
+              <div><dt className="text-[15px] text-[#65675f]">Registered enterprise</dt><dd className="mt-1 font-semibold">{siteName}</dd></div>
               <div><dt className="text-[15px] text-[#65675f]">Udyam registration number</dt><dd className="mt-1 break-words font-semibold">UDYAM-RJ-02-0144798</dd></div>
               <div><dt className="text-[15px] text-[#65675f]">Enterprise classification</dt><dd className="mt-1">Micro · Classification year 2025–26</dd></div>
               <div><dt className="text-[15px] text-[#65675f]">Classification date</dt><dd className="mt-1"><time dateTime="2026-02-23">23 February 2026</time></dd></div>

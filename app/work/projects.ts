@@ -37,7 +37,7 @@ export const projects = {
       "RO, ETP/STP and cooling-tower plant setup service pages",
       "Product-aware enquiry paths, downloads and technical FAQs",
     ],
-    evidence: "The live website identifies Golddigi as its designer and maintainer and currently lists its Bhiwadi address, catalogue categories and plant services.",
+    evidence: "The live website identifies Gold Digi as its designer and maintainer and currently lists its Bhiwadi address, catalogue categories and plant services.",
   },
 } as const;
 

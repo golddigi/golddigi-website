@@ -1,3 +1,4 @@
+export const siteName = "Gold Digi";
 export const siteUrl = "https://golddigi.com";
 
 export const siteContact = {

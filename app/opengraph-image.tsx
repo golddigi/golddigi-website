@@ -1,8 +1,9 @@
 import { readFile } from "node:fs/promises";
 import { join } from "node:path";
 import { ImageResponse } from "next/og";
+import { siteName } from "./site-config";
 
-export const alt = "Golddigi — websites, Google Business Profile and automation services, based in Bhiwadi";
+export const alt = `${siteName} — websites, Google Business Profile and automation services, based in Bhiwadi`;
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 
@@ -15,7 +16,7 @@ export default async function OpenGraphImage() {
         {/* ImageResponse renders a native image from the embedded PNG. */}
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img src={markSource} alt="" width={52} height={52} style={{ marginRight: 12 }} />
-        golddigi<span style={{ color: "#b63619" }}>.</span>
+        {siteName}
       </div>
       <div style={{ display: "flex", flexDirection: "column", fontSize: 64, lineHeight: 1.15, letterSpacing: -2 }}>
         <div>Business websites.</div>

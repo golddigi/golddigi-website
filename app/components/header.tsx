@@ -3,6 +3,7 @@
 import { useEffect, useState } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
+import { siteName } from "../site-config";
 import { BrandMark, Icon } from "./icons";
 
 const links = [
@@ -40,12 +41,12 @@ export function Header() {
         <Link
           className="brand [&>img]:size-9"
           href="/"
-          aria-label="Golddigi home"
+          aria-label={`${siteName} home`}
           onClick={() => setOpen(false)}
         >
           <BrandMark />
           <span>
-            golddigi<span className="orange-text">.</span>
+            {siteName}
           </span>
         </Link>
         <nav className="desktop-nav max-[1279px]:!hidden" aria-label="Main navigation">

@@ -21,7 +21,7 @@ const questions = [
   ["Is this also called Tibbati Market Bhiwadi?", "Visitors may search for Tibet Market, Tibetan Market or Tibbati Market Bhiwadi. Use the coordinates on this page to identify the destination rather than relying on the name alone."],
   ["What can you shop for?", "Confirm the current stalls and available items before travelling for a particular purchase. We haven’t verified current stock or prices."],
   ["What are the opening and closing times?", `Tibet Market Bhiwadi’s opening hours are ${openingHours}. If you’re making a special trip, confirm that the market is operating on your planned date.`],
-  ["Is this the market’s official website?", "This is an independent visitor guide published by Golddigi, a Bhiwadi-based website and automation business. We don’t operate the market, take bookings for it or confirm stall availability."],
+  ["Is this the market’s official website?", "This is an independent visitor guide published by Gold Digi, a Bhiwadi-based website and automation business. We don’t operate the market, take bookings for it or confirm stall availability."],
 ];
 
 export default function TibetMarketGuide() {
@@ -48,7 +48,7 @@ export default function TibetMarketGuide() {
               Tibet Market <em className="text-[#9e351c]">Bhiwadi</em>
             </h1>
             <p className={captionStyle}>
-              <span className="mr-3 inline-block">Independent visitor guide by Golddigi</span>
+              <span className="mr-3 inline-block">Independent visitor guide by Gold Digi</span>
               <span className="inline-block">Updated <time dateTime="2026-11-12">12 November 2026</time></span>
             </p>
           </header>

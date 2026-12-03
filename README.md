@@ -1,4 +1,4 @@
-# Golddigi
+# Gold Digi
 
 A digital services website for custom websites, Google Business Profile optimization, and AI automations. Built with Next.js 16, React 19, and CSS, with responsive layouts and locally served brand assets.
 

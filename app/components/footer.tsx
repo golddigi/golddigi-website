@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { BrandMark, Icon } from "./icons";
-import { siteContact, whatsappLink } from "../site-config";
+import { siteContact, siteName, whatsappLink } from "../site-config";
 import styles from "./footer.module.css";
 
 export function Footer() {
@@ -8,8 +8,8 @@ export function Footer() {
     <footer className={`footer section-wrap ${styles.footer}`}>
       <div className={styles.top}>
         <div>
-          <Link className="brand" href="/" aria-label="Golddigi home">
-            <BrandMark /><span>golddigi<span className="orange-text">.</span></span>
+          <Link className="brand" href="/" aria-label={`${siteName} home`}>
+            <BrandMark /><span>{siteName}</span>
           </Link>
           <p className={styles.description}>Based in Bhiwadi.<br />Websites, local presence and automations, delivered remotely too.</p>
         </div>
@@ -31,7 +31,7 @@ export function Footer() {
         </div>
       </div>
       <div className="footer-bottom">
-        <span>© {new Date().getFullYear()} Golddigi</span>
+        <span>© {new Date().getFullYear()} {siteName}</span>
         <span>Websites · Google Business Profile · AI automations</span>
         <span>Thoughtful by design <span className="orange-text">✳</span></span>
       </div>

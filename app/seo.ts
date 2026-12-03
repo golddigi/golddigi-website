@@ -1,18 +1,18 @@
 import type { Metadata } from "next";
-import { siteUrl } from "./site-config";
+import { siteName, siteUrl } from "./site-config";
 
 // Register only complete, public pages here. Metadata and crawl discovery share
 // this list so unpublished city pages cannot accidentally enter the sitemap.
 export const publicPages = {
   "/guides": {
     kind: "guide",
-    title: "Local Visitor Guides for Bhiwadi & Tauru | Golddigi",
+    title: `Local Visitor Guides for Bhiwadi & Tauru | ${siteName}`,
     name: "Guides",
     description: "Plan a visit to Tibet Market in Bhiwadi or Khatu Shyam Mandir in Tauru. Find maps, opening hours and tips before you leave.",
   },
   "/privacy": {
     kind: "guide",
-    title: "Privacy & Website Analytics | Golddigi",
+    title: `Privacy & Website Analytics | ${siteName}`,
     name: "Privacy and website analytics",
     description: "How we use Google Analytics to understand website visits, how enquiry links work, and how to contact us about privacy.",
   },
@@ -30,55 +30,55 @@ export const publicPages = {
   },
   "/about": {
     kind: "about",
-    title: "About Our Digital Services | Golddigi",
-    name: "About Golddigi",
+    title: `About Our Digital Services | ${siteName}`,
+    name: `About ${siteName}`,
     description: "Explore our Bhiwadi-based website, Google Business Profile and automation services, business registration, project examples and working process.",
   },
   "/websites/bhiwadi": {
     kind: "service",
-    title: "Website Design in Bhiwadi | Business Websites | Golddigi",
+    title: `Website Design in Bhiwadi | Business Websites | ${siteName}`,
     name: "Website design in Bhiwadi",
     description: "Bhiwadi-based website design for business services, product catalogues and portfolios. Explore real projects and plan your website with remote reviews.",
   },
   "/": {
     kind: "home",
-    title: "Web Design, Google Business Profile & Automation | Golddigi",
+    title: `Web Design, Google Business Profile & Automation | ${siteName}`,
     name: "Websites, Google Business Profile & AI automations",
     description: "Custom business websites, Google Business Profile management and AI automations. Explore our projects and discuss your website, local presence or workflow.",
   },
   "/websites": {
     kind: "service",
-    title: "Website Design & Development Services | Golddigi",
+    title: `Website Design & Development Services | ${siteName}`,
     name: "Website design and development",
     description: "Custom website design and development for small businesses. Explore real projects, responsive design, editable content, hosting and enquiry options.",
   },
   "/google-business-profile": {
     kind: "service",
-    title: "Google Business Profile Optimization & Management | Golddigi",
+    title: `Google Business Profile Optimization & Management | ${siteName}`,
     name: "Google Business Profile optimization and management",
     description: "Google Business Profile optimization and management for local businesses: business details, services, photos, review replies and performance reporting.",
   },
   "/ai-automations": {
     kind: "service",
-    title: "WhatsApp, Email & IndiaMART Automations | Golddigi",
+    title: `WhatsApp, Email & IndiaMART Automations | ${siteName}`,
     name: "AI automation services",
     description: "Explore AI agents for WhatsApp conversations and email replies, plus automated IndiaMART lead capture. Practical n8n workflows built around your business.",
   },
   "/case-studies/whatsapp-campaign-result": {
     kind: "case-study",
-    title: "WhatsApp Campaign: Client-Reported Sales & Context | Golddigi",
+    title: `WhatsApp Campaign: Client-Reported Sales & Context | ${siteName}`,
     name: "Water treatment WhatsApp campaign case study",
     description: "See how a selected audience and two months of website, catalogue, search and Google profile work supported a three-day WhatsApp campaign and ₹4 lakh in reported gross sales.",
   },
   "/work/shivom-designs": {
     kind: "project",
-    title: "Shivom Designs Website Project | Golddigi",
+    title: `Shivom Designs Website Project | ${siteName}`,
     name: "Shivom Designs website project",
     description: "Explore a website project for an Ahmedabad interior design business, with service information, a visual portfolio, FAQs and clear enquiry options.",
   },
   "/work/daksha-enterprises": {
     kind: "project",
-    title: "Daksha Enterprises Website Project | Golddigi",
+    title: `Daksha Enterprises Website Project | ${siteName}`,
     name: "Daksha Enterprises website project",
     description: "Explore a product-led website for a Bhiwadi water treatment supplier, with product categories, plant services, technical details and enquiry paths.",
   },
@@ -94,7 +94,7 @@ export function pageMetadata(path: PublicPagePath): Metadata {
     alternates: { canonical: path },
     openGraph: {
       title, description, url: path,
-      type: "website", locale: "en_IN", siteName: "Golddigi",
+      type: "website", locale: "en_IN", siteName,
     },
     twitter: { card: "summary_large_image", title, description },
   };

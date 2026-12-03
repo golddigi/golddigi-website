@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { siteName } from "./site-config";
 import Link from "next/link";
 import { Footer } from "./components/footer";
 import { Header } from "./components/header";
@@ -6,7 +7,7 @@ import { Icon } from "./components/icons";
 import styles from "./not-found.module.css";
 
 export const metadata: Metadata = {
-  title: "Page not found | Golddigi",
+  title: `Page not found | ${siteName}`,
 };
 
 export default function NotFound() {
