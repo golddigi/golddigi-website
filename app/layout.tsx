@@ -11,12 +11,11 @@ export const metadata: Metadata = {
       ? { "msvalidate.01": process.env.BING_SITE_VERIFICATION }
       : undefined,
   },
-  icons: { icon: "/icon.svg", shortcut: "/icon.svg" },
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
-    <html lang="en" data-scroll-behavior="smooth">
+    <html id="top" lang="en" data-scroll-behavior="smooth">
       <body>
         {children}
         <Script src="https://www.googletagmanager.com/gtag/js?id=G-FK4QX2QF54" strategy="afterInteractive" />
