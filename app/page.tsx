@@ -170,6 +170,14 @@ export default function Home() {
             <Icon name="plus" /> Start with one service. Connect your profile,
             website, and follow-up as your business needs grow.
           </p>
+          <div className="mt-4 flex flex-wrap gap-x-6">
+            <Link href="/indiamart-optimization" className="inline-flex min-h-11 items-center gap-2 text-[15px] font-semibold !text-[#9e341d] underline underline-offset-4">
+              Explore IndiaMART optimization <Icon name="arrow-up-right" />
+            </Link>
+            <Link href="/justdial-optimization" className="inline-flex min-h-11 items-center gap-2 text-[15px] font-semibold !text-[#9e341d] underline underline-offset-4">
+              Explore Justdial optimization <Icon name="arrow-up-right" />
+            </Link>
+          </div>
         </section>
 
         <section className="section-wrap selected-work" id="work" aria-labelledby="work-title">

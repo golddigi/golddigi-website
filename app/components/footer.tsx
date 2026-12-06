@@ -21,6 +21,8 @@ export function Footer() {
           <Link href="/guides">Guides</Link>
           <Link href="/google-business-profile">Google Business Profile</Link>
           <Link href="/ai-automations">AI automations</Link>
+          <Link href="/indiamart-optimization">IndiaMART optimization</Link>
+          <Link href="/justdial-optimization">Justdial optimization</Link>
           <Link href="/#business-setup">Business essentials</Link>
           <Link href="/#faq">FAQs</Link>
         </nav>

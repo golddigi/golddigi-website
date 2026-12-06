@@ -58,6 +58,18 @@ export const publicPages = {
     name: "Google Business Profile optimization and management",
     description: "Google Business Profile optimization and management for local businesses: business details, services, photos, review replies and performance reporting.",
   },
+  "/indiamart-optimization": {
+    kind: "service",
+    title: `IndiaMART Profile Optimization from ₹5,000 | ${siteName}`,
+    name: "IndiaMART profile optimization services",
+    description: "Optimize your whole IndiaMART seller profile, from company details and product listings to BuyLead selection and enquiry follow-up. Starts at ₹5,000.",
+  },
+  "/justdial-optimization": {
+    kind: "service",
+    title: `Justdial Listing Optimization Services | ${siteName}`,
+    name: "Justdial listing optimization services",
+    description: "Improve your Justdial business listing, service categories, contact details and enquiry process. Get help reviewing an existing free listing or paid plan.",
+  },
   "/ai-automations": {
     kind: "service",
     title: `WhatsApp, Email & IndiaMART Automations | ${siteName}`,

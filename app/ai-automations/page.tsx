@@ -66,6 +66,9 @@ export default function AutomationsPage() {
             <article>
               <h3 className="mb-3 text-2xl font-medium tracking-tight">IndiaMART lead capture</h3>
               <p className="text-[15px] leading-relaxed text-[var(--muted)]">We capture new IndiaMART enquiries and save the lead details to a database, giving you an organized place to review enquiries without copying each record by hand.</p>
+              <Link href="/indiamart-optimization" className="mt-2 inline-flex min-h-11 items-center text-[15px] font-semibold !text-[#9e341d] underline underline-offset-4">
+                Need help with your IndiaMART listings?
+              </Link>
             </article>
           </div>
           <AutomationShowcase />
