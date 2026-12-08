@@ -6,9 +6,15 @@ import { siteName, siteUrl } from "./site-config";
 export const publicPages = {
   "/guides": {
     kind: "guide",
-    title: `Local Visitor Guides for Bhiwadi & Tauru | ${siteName}`,
+    title: `Buying Guides & Local Visitor Guides | ${siteName}`,
     name: "Guides",
-    description: "Plan a visit to Tibet Market in Bhiwadi or Khatu Shyam Mandir in Tauru. Find maps, opening hours and tips before you leave.",
+    description: "Compare four smart TVs, or find maps, opening hours and visitor tips for Tibet Market in Bhiwadi and Khatu Shyam Mandir in Tauru.",
+  },
+  "/guides/smart-tv-comparison": {
+    kind: "guide",
+    title: `32- and 40-inch Smart TV Comparison | ${siteName}`,
+    name: "Motorola, VW, Samsung and Philips smart TVs compared",
+    description: "Compare Motorola 32-inch QLED, VW OptimaX 40-inch, Samsung H4650F and Philips 6100 by picture, apps, sound, ports and warranty.",
   },
   "/privacy": {
     kind: "guide",

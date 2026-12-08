@@ -7,6 +7,7 @@ import { pageMetadata, publicPages } from "../seo";
 export const metadata = pageMetadata("/guides");
 
 const guides = [
+  "/guides/smart-tv-comparison",
   "/khatu-shyam-mandir-tauru",
   "/guides/tibet-market-bhiwadi",
 ] as const;
@@ -19,7 +20,7 @@ export default function GuidesPage() {
       <Header />
       <main id="main" className="mx-auto max-w-6xl px-5 pb-16 pt-8 font-[system-ui,'Segoe_UI',sans-serif] sm:px-10 sm:pb-24 sm:pt-12">
         <h1 className="mb-3! font-[Georgia,'Times_New_Roman',serif] text-4xl font-normal tracking-normal! sm:text-6xl">Guides</h1>
-        <p className="max-w-[65ch] text-[1.0625rem] leading-relaxed">Find maps, opening hours, and practical information for visits in and around Bhiwadi.</p>
+        <p className="max-w-[65ch] text-[1.0625rem] leading-relaxed">Compare smart TVs or find maps, opening hours and tips for places in and around Bhiwadi.</p>
         <ul className="mt-8 max-w-3xl border-t border-[#deded5] sm:mt-10">
           {guides.map((path) => (
             <li key={path} className="border-b border-[#deded5]">
