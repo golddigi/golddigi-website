@@ -16,6 +16,7 @@ const services = [
   "Custom website",
   "Google Business Profile",
   "WhatsApp automation",
+  "WhatsApp AI agent and booking assistant",
   "Email automation",
   "Email marketing",
   "Quotation follow-up system",

@@ -82,6 +82,12 @@ export const publicPages = {
     name: "Justdial listing optimization services",
     description: "Improve your Justdial business listing, service categories, contact details and enquiry process. Get help reviewing an existing free listing or paid plan.",
   },
+  "/whatsapp-ai-booking-assistant": {
+    kind: "service",
+    title: `WhatsApp AI Agent & Booking Assistant | ${siteName}`,
+    name: "WhatsApp AI agent and booking assistant",
+    description: "Set up a WhatsApp AI assistant for your small business to answer common questions after hours, capture enquiries and book appointments around your availability.",
+  },
   "/quotation-tracking": {
     kind: "service",
     title: `Quotation Follow-Up System | ${siteName}`,

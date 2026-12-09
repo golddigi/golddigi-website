@@ -46,6 +46,9 @@ export default function AutomationsPage() {
             <p>Stay in the conversation, without doing every step yourself.</p>
             <span>We build agents that respond on WhatsApp and email, and workflows that turn incoming IndiaMART enquiries into organized lead records.</span>
             <a className="button button-orange" href="#automation-showcase">See how they work <Icon name="arrow-down" /></a>
+            <Link href="/whatsapp-ai-booking-assistant" className="inline-flex min-h-11 items-center gap-2 text-[15px] font-semibold !text-[#9e341d] underline underline-offset-4">
+              WhatsApp AI agent &amp; booking assistant <Icon name="arrow-up-right" />
+            </Link>
             <Link href="/quotation-tracking" className="inline-flex min-h-11 items-center gap-2 text-[15px] font-semibold !text-[#9e341d] underline underline-offset-4">
               Quotation follow-up system <Icon name="arrow-up-right" />
             </Link>
