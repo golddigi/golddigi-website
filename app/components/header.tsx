@@ -14,9 +14,10 @@ const links = [
   { label: "About us", href: "/about" },
 ];
 
-export function Header() {
+export function Header({ contactHref }: { contactHref?: string }) {
   const [open, setOpen] = useState(false);
   const pathname = usePathname();
+  const enquiryHref = contactHref ?? (pathname === "/" ? "#contact" : "/#contact");
 
   useEffect(() => {
     // Service pages start at their introduction; fragment links keep their target.
@@ -61,7 +62,7 @@ export function Header() {
         </nav>
         <a
           className="button button-small button-dark header-cta"
-          href={pathname === "/" ? "#contact" : "/#contact"}
+          href={enquiryHref}
           onClick={() => setOpen(false)}
         >
           Let’s talk <Icon name="arrow-up-right" />
@@ -98,7 +99,7 @@ export function Header() {
           </NavigationLink>
           );
         })}
-        <a href={pathname === "/" ? "#contact" : "/#contact"} onClick={() => setOpen(false)}>
+        <a href={enquiryHref} onClick={() => setOpen(false)}>
           Let’s talk<Icon name="arrow-up-right" />
         </a>
       </nav>

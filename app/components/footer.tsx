@@ -13,6 +13,8 @@ const navigation = [
       { href: "/websites/bhiwadi", label: "Website design in Bhiwadi" },
       { href: "/google-business-profile", label: "Google Business Profile" },
       { href: "/ai-automations", label: "AI automations" },
+      { href: "/email-marketing", label: "Email marketing" },
+      { href: "/quotation-tracking", label: "Quotation follow-up system" },
       { href: "/indiamart-optimization", label: "IndiaMART optimization" },
       { href: "/justdial-optimization", label: "Justdial optimization" },
       { href: "/#business-setup", label: "Business essentials" },
@@ -40,13 +42,13 @@ const contacts = [
 const columnTitle = "mb-2 text-xs font-semibold uppercase tracking-widest text-[#bec0b5]";
 const button = "inline-flex min-h-11 items-center justify-center gap-2 rounded-md px-4 py-3 text-[15px] font-semibold sm:px-5";
 
-export function Footer() {
+export function Footer({ showEnquiry = true }: { showEnquiry?: boolean }) {
   const pathname = usePathname();
 
   return (
-    <footer className="mt-24 bg-[#242723] text-[#f7f6f2] sm:mt-28 [&_a:focus-visible]:outline-[#ffac91] [&_a:focus-visible]:outline-offset-2" aria-labelledby="footer-heading">
+    <footer className={`bg-[#242723] text-[#f7f6f2] [&_a:focus-visible]:outline-[#ffac91] [&_a:focus-visible]:outline-offset-2 ${showEnquiry ? "mt-24 sm:mt-28" : "pt-6"}`} aria-labelledby={showEnquiry ? "footer-heading" : undefined}>
       <div className="mx-auto max-w-[1180px] px-5 sm:px-8">
-        <section className="relative -top-12 -mb-8 grid gap-5 rounded-[14px] bg-[#b73b22] p-6 text-white shadow-[0_24px_48px_-24px_#24272373] sm:p-9 lg:-top-16 lg:-mb-10 lg:grid-cols-[1fr_auto] lg:items-center lg:gap-8">
+        {showEnquiry && <section className="relative -top-12 -mb-8 grid gap-5 rounded-[14px] bg-[#b73b22] p-6 text-white shadow-[0_24px_48px_-24px_#24272373] sm:p-9 lg:-top-16 lg:-mb-10 lg:grid-cols-[1fr_auto] lg:items-center lg:gap-8">
           <div>
             <h2 id="footer-heading" className="text-balance !text-[clamp(1.65rem,3.2vw,2.375rem)] !leading-tight !tracking-tight">Want more of the right enquiries?</h2>
             <p className="mt-3 max-w-[58ch] text-[15px] leading-relaxed">
@@ -61,7 +63,7 @@ export function Footer() {
               Open email app <Icon name="arrow-up-right" className="size-[18px]" />
             </a>
           </div>
-        </section>
+        </section>}
 
         <div className="grid gap-8 pb-10 pt-6 sm:grid-cols-2 lg:grid-cols-[1.25fr_1.1fr_.8fr_1.1fr] lg:gap-7 lg:pb-14">
           <div>

@@ -8,6 +8,8 @@ import styles from "./project-form.module.css";
 type ProjectFormProps = {
   contactEmail?: string;
   bookingUrl?: string;
+  defaultService?: (typeof services)[number];
+  messageIntro?: string;
 };
 
 const services = [
@@ -15,17 +17,19 @@ const services = [
   "Google Business Profile",
   "WhatsApp automation",
   "Email automation",
+  "Email marketing",
+  "Quotation follow-up system",
   "IndiaMART leads",
   "Business setup",
   "Not sure yet",
-];
+] as const;
 
-export function ProjectForm({ contactEmail, bookingUrl }: ProjectFormProps) {
+export function ProjectForm({ contactEmail, bookingUrl, defaultService = "Not sure yet", messageIntro = "Hello, we’d like to discuss a project." }: ProjectFormProps) {
   const id = useId();
   const [status, setStatus] = useState("");
   const recipient = contactEmail?.trim() || siteContact.email;
   const emailLink = "mailto:" + encodeURIComponent(recipient);
-  const directWhatsappLink = whatsappLink("Hello, we’d like to discuss a project.");
+  const directWhatsappLink = whatsappLink(messageIntro);
 
   function handleSubmit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
@@ -34,7 +38,7 @@ export function ProjectForm({ contactEmail, bookingUrl }: ProjectFormProps) {
     const data = new FormData(form);
     const name = String(data.get("name") ?? "").trim();
     const business = String(data.get("business") ?? "").trim();
-    const service = String(data.get("service") ?? "Not sure yet");
+    const service = String(data.get("service") ?? defaultService);
     const details = String(data.get("details") ?? "").trim();
     const detailsInput = form.elements.namedItem("details") as HTMLTextAreaElement;
 
@@ -45,7 +49,7 @@ export function ProjectForm({ contactEmail, bookingUrl }: ProjectFormProps) {
     }
 
     const message = [
-      "Hello, we’d like to discuss a project.",
+      messageIntro,
       "",
       "Name: " + name,
       "Interested in: " + service,
@@ -108,7 +112,7 @@ export function ProjectForm({ contactEmail, bookingUrl }: ProjectFormProps) {
             className={styles.input + " " + styles.select}
             id={id + "-service"}
             name="service"
-            defaultValue="Not sure yet"
+            defaultValue={defaultService}
             required
           >
             {services.map((service) => (

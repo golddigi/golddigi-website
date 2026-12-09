@@ -76,6 +76,18 @@ export const publicPages = {
     name: "Justdial listing optimization services",
     description: "Improve your Justdial business listing, service categories, contact details and enquiry process. Get help reviewing an existing free listing or paid plan.",
   },
+  "/quotation-tracking": {
+    kind: "service",
+    title: `Quotation Follow-Up System | ${siteName}`,
+    name: "Quotation follow-up system",
+    description: "Set up a reusable quotation template in Zoho Books. Keep customer details, sent quotes and follow-up dates together so you can see what needs attention.",
+  },
+  "/email-marketing": {
+    kind: "service",
+    title: `Gmail Email Marketing & Automation Services | ${siteName}`,
+    name: "Email marketing",
+    description: "Send individual campaigns from your Google Workspace inbox. Get help with Gmail mail merge, welcome emails, updates, follow-ups and sender authentication.",
+  },
   "/ai-automations": {
     kind: "service",
     title: `WhatsApp, Email & IndiaMART Automations | ${siteName}`,
