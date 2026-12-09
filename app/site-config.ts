@@ -1,5 +1,6 @@
 export const siteName = "Gold Digi";
 export const siteUrl = "https://golddigi.com";
+export const udyamRegistrationNumber = "UDYAM-RJ-02-0144798";
 
 export const siteContact = {
   email: "apurv@golddigi.com",

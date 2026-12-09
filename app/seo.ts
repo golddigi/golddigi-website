@@ -40,6 +40,12 @@ export const publicPages = {
     name: `About ${siteName}`,
     description: "Explore our Bhiwadi-based website, Google Business Profile and automation services, business registration, project examples and working process.",
   },
+  "/certifications": {
+    kind: "guide",
+    title: `Udyam Registration Certificate | ${siteName}`,
+    name: "Udyam registration certificate",
+    description: "View Gold Digi’s Udyam Registration Certificate and verify the business registration through the official Government of India portal.",
+  },
   "/websites/bhiwadi": {
     kind: "service",
     title: `Website Design in Bhiwadi | Business Websites | ${siteName}`,

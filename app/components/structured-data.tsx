@@ -1,5 +1,5 @@
 import { absolutePageUrl, publicPages, type PublicPagePath } from "../seo";
-import { siteContact, siteName, siteUrl } from "../site-config";
+import { siteContact, siteName, siteUrl, udyamRegistrationNumber } from "../site-config";
 
 export function StructuredData({ path }: { path: PublicPagePath }) {
   const page = publicPages[path];
@@ -13,11 +13,11 @@ export function StructuredData({ path }: { path: PublicPagePath }) {
       name: siteName, url: `${siteUrl}/`,
       logo: `${siteUrl}/golddigi%20logo.svg`,
       legalName: siteName,
-      ...(page.kind === "about" ? {
+      ...(page.kind === "about" || path === "/certifications" ? {
         identifier: {
           "@type": "PropertyValue",
           propertyID: "Udyam registration number",
-          value: "UDYAM-RJ-02-0144798",
+          value: udyamRegistrationNumber,
         },
       } : {}),
       location: { "@type": "Place", name: "Bhiwadi" },

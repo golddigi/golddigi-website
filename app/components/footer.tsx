@@ -24,6 +24,7 @@ const navigation = [
     title: "Company",
     links: [
       { href: "/about", label: "About us" },
+      { href: "/certifications", label: "Business registration" },
       { href: "/guides", label: "Guides" },
       { href: "/#faq", label: "FAQs" },
       { href: "/privacy", label: "Privacy & analytics" },

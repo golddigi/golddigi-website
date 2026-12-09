@@ -3,7 +3,7 @@ import { Header } from "../components/header";
 import { Footer } from "../components/footer";
 import { StructuredData } from "../components/structured-data";
 import { pageMetadata } from "../seo";
-import { siteName } from "../site-config";
+import { siteName, udyamRegistrationNumber } from "../site-config";
 
 export const metadata = pageMetadata("/about");
 
@@ -59,11 +59,14 @@ export default function AboutPage() {
           <div>
             <h2 id="registration-title" className="text-3xl font-semibold tracking-[-0.02em] sm:text-4xl">Our business registration</h2>
             <p className="mt-5 max-w-lg">Our Udyam Registration Certificate records the enterprise as a micro enterprise with services as its major activity.</p>
+            <Link href="/certifications" className="mt-3 inline-flex min-h-11 items-center font-semibold !text-[#9e351c] underline underline-offset-4">
+              View our Udyam certificate
+            </Link>
           </div>
           <div className="min-w-0 max-w-2xl">
             <dl className="grid gap-x-8 gap-y-5 sm:grid-cols-2">
               <div><dt className="text-[15px] text-[#65675f]">Registered enterprise</dt><dd className="mt-1 font-semibold">{siteName}</dd></div>
-              <div><dt className="text-[15px] text-[#65675f]">Udyam registration number</dt><dd className="mt-1 break-words font-semibold">UDYAM-RJ-02-0144798</dd></div>
+              <div><dt className="text-[15px] text-[#65675f]">Udyam registration number</dt><dd className="mt-1 break-words font-semibold">{udyamRegistrationNumber}</dd></div>
               <div><dt className="text-[15px] text-[#65675f]">Enterprise classification</dt><dd className="mt-1">Micro · Classification year 2025–26</dd></div>
               <div><dt className="text-[15px] text-[#65675f]">Classification date</dt><dd className="mt-1"><time dateTime="2026-02-23">23 February 2026</time></dd></div>
               <div><dt className="text-[15px] text-[#65675f]">Enterprise registration date</dt><dd className="mt-1"><time dateTime="2025-10-01">1 October 2025</time></dd></div>
