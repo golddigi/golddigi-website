@@ -23,6 +23,12 @@ const gifts = [
     links: [["View on Amazon", "https://link.amazon/B04pkxrm3"]],
   },
   {
+    use: "For winter outings",
+    name: "White woollen palazzo trousers",
+    tip: "If Mum likes to pair her kurtas with wide-leg trousers, we’d pick these for cooler days. They have a mid-rise elastic waist. Check the length against a pair she wears with flats so the hems clear the ground.",
+    links: [["View on Amazon", "https://link.amazon/B02ZdhXx4"]],
+  },
+  {
     use: "For everyday errands",
     name: "Doctor Health Super Soft wedge sandals",
     tip: "These cushioned wedges suit someone who already likes a strap between her toes. Both listings describe the same style. Compare the photos, available sizes and return options before choosing a pair.",
