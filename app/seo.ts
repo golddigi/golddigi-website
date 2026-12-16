@@ -10,6 +10,12 @@ export const publicPages = {
     name: "Guides",
     description: "Compare four smart TVs, or find maps, opening hours and visitor tips for Tibet Market in Bhiwadi and Khatu Shyam Mandir in Tauru.",
   },
+  "/guides/mothers-day-gifts": {
+    kind: "guide",
+    title: `Best Useful Mother’s Day Gifts in India | ${siteName}`,
+    name: "Useful Mother’s Day gifts",
+    description: "Compare everyday pyjamas, winter fleece bottoms and cushioned wedge sandals, with tips on choosing the right fit for Mum.",
+  },
   "/guides/smart-tv-comparison": {
     kind: "guide",
     title: `32- and 40-inch Smart TV Comparison | ${siteName}`,
