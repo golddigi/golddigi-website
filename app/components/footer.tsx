@@ -26,6 +26,7 @@ const navigation = [
       { href: "/about", label: "About us" },
       { href: "/certifications", label: "Business registration" },
       { href: "/guides", label: "Guides" },
+      { href: "/cards", label: "Cards" },
       { href: "/#faq", label: "FAQs" },
       { href: "/privacy", label: "Privacy & analytics" },
     ],
