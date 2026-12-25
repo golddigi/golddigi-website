@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { Footer } from "../components/footer";
 import { Header } from "../components/header";
 import { Icon } from "../components/icons";
@@ -9,6 +10,14 @@ import { siteContact, whatsappLink } from "../site-config";
 export const metadata = pageMetadata("/own-the-top-spot");
 
 const intro = "Hello, we’re interested in Own the Top Spot. Can we arrange an online meeting?";
+const optionalServices = [
+  ["Professional email", "We help you register a domain, arrange hosting and set up Google Workspace so customers can write to an address like sales@yourbusiness.in. We configure email authentication and test that you can send and receive messages.", [["Domains, hosting and email", "/#business-setup"]]],
+  ["Email marketing and list cleaning", "We prepare campaigns and follow-ups for people who signed up. For a new sending address, we warm it up by starting with small sends to engaged subscribers and increasing gradually. We remove invalid addresses, stop sending to addresses that permanently bounce and honour unsubscribes. This helps protect your sender reputation.", [["Email marketing", "/email-marketing"]]],
+  ["WhatsApp Business marketing", "We prepare product announcements, offers and reminders for customers who opted in. We can also set up a WhatsApp assistant to answer common questions, collect enquiry details and help customers book appointments.", [["WhatsApp booking assistant", "/whatsapp-ai-booking-assistant"]]],
+  ["IndiaMART and Justdial", "We update your listings, product categories, photos and contact details so buyers can check what you supply and send a relevant enquiry.", [["IndiaMART", "/indiamart-optimization"], ["Justdial", "/justdial-optimization"]]],
+  ["Enquiries and follow-ups", "We can automate repetitive tasks, organise incoming leads and set reminders for unanswered quotations. Together we review which enquiries became bookings or orders and decide where to focus next.", [["AI automations", "/ai-automations"], ["Quotation tracking", "/quotation-tracking"]]],
+] as const;
+
 const questions = [
   ["Can you guarantee the top spot?", "No. Google can show different results to two people searching for the same thing. ChatGPT, Gemini and Perplexity can also recommend different businesses. We aim for first place, but we can’t promise a position, an AI mention or a particular number of sales."],
   ["Can we request work during the month?", "Yes. Share the change you need and any important dates. We’ll confirm where it fits in the schedule. If it falls outside the retainer, we’ll agree on the additional work with you before starting."],
@@ -67,7 +76,7 @@ export default function OwnTheTopSpot() {
               ["Google Search and Maps", "We review how your business appears for the products and services you want to sell. We update your Google Business Profile where applicable, so customers can check your service areas, see your work and reach you."],
               ["Google Ads", "We can set up and run campaigns or take over existing ones. If your stock changes, a service area expands or a promotion ends, we can update the ads and the pages customers visit after clicking."],
               ["AI recommendations", "We check what ChatGPT, Gemini and Perplexity say about your business. We help you publish accurate answers about what you offer, who you serve and how your products compare."],
-              ["Your website", "Depending on the agreed scope, we can build a new site, revamp an existing one or improve individual pages. We handle technical SEO, mobile usability, product and service content, and the steps from a first visit to an enquiry."],
+              ["Your website", "We can build a custom website, revamp an existing one or maintain it as your business changes. We handle technical SEO, mobile usability, product and service content, and the steps from a first visit to an enquiry."],
               ["Ongoing work", "We keep improving pages and adding content as customer needs change. Together we review which calls, bookings and orders came from search and decide what needs attention next."],
               ["Competitor exclusivity", "Before we start, we agree on your business category and the area you serve. While you retain us, we won’t work with a direct competitor in that market. That commitment ends when the retainer ends."],
             ].map(([title, copy]) => (
@@ -90,6 +99,30 @@ export default function OwnTheTopSpot() {
                   <p className="max-w-[65ch] pb-6">{answer}</p>
                 </details>
               ))}
+              <details className="group border-b border-black/20">
+                <summary className="flex cursor-pointer list-none items-center justify-between gap-5 py-5 font-semibold leading-snug [&::-webkit-details-marker]:hidden">
+                  What other services can we request?
+                  <span aria-hidden="true" className="shrink-0 motion-safe:transition-transform group-open:rotate-45"><Icon name="plus" /></span>
+                </summary>
+                <p className="max-w-[65ch]">These services are optional. If you need one, we’ll agree on how it fits into your retainer and what to prioritise that month.</p>
+                <dl className="pb-5">
+                  {optionalServices.map(([title, copy, links]) => (
+                    <div key={title} className="mt-6 border-t border-black/15 pt-5">
+                      <dt className="font-semibold">{title}</dt>
+                      <dd className="mt-2 max-w-[65ch] text-lg">
+                        {copy}
+                        <div className="mt-2 flex flex-wrap gap-x-6">
+                          {links.map(([label, href]) => (
+                            <Link key={href} href={href} className="text-link inline-flex min-h-11 items-center gap-2 !text-base">
+                              {label} <Icon name="arrow-up-right" />
+                            </Link>
+                          ))}
+                        </div>
+                      </dd>
+                    </div>
+                  ))}
+                </dl>
+              </details>
             </div>
           </div>
         </section>
