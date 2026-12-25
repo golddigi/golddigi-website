@@ -178,6 +178,9 @@ export default function Home() {
             website, and follow-up as your business needs grow.
           </p>
           <div className="mt-4 flex flex-wrap gap-x-6">
+            <Link href="/database-management" className="inline-flex min-h-11 items-center gap-2 text-[15px] font-semibold !text-[#9e341d] underline underline-offset-4">
+              Database management &amp; custom dashboards <Icon name="arrow-up-right" />
+            </Link>
             <Link href="/quotation-tracking" className="inline-flex min-h-11 items-center gap-2 text-[15px] font-semibold !text-[#9e341d] underline underline-offset-4">
               Quotation follow-up system <Icon name="arrow-up-right" />
             </Link>

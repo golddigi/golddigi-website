@@ -13,6 +13,7 @@ type ProjectFormProps = {
 };
 
 const services = [
+  "Database management & custom dashboards",
   "Own the Top Spot",
   "Custom website",
   "Google Business Profile",
@@ -166,7 +167,7 @@ export function ProjectForm({ contactEmail, bookingUrl, defaultService = "Not su
             className={styles.input + " " + styles.textarea}
             id={id + "-details"}
             name="details"
-            placeholder={defaultService === "Own the Top Spot" ? "What do you sell, where do you work and who would you like to hear from?" : "Tell us about your website, Google Business Profile, or a task you’d like to make easier."}
+            placeholder={defaultService === "Database management & custom dashboards" ? "What records do you manage, and what would you like to see or update? Leave out private data." : defaultService === "Own the Top Spot" ? "What do you sell, where do you work and who would you like to hear from?" : "Tell us about your website, Google Business Profile, or a task you’d like to make easier."}
             rows={4}
             maxLength={2000}
             required

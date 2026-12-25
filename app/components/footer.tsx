@@ -13,6 +13,7 @@ const navigation = [
       { href: "/websites", label: "Custom websites" },
       { href: "/websites/bhiwadi", label: "Website design in Bhiwadi" },
       { href: "/google-business-profile", label: "Google Business Profile" },
+      { href: "/database-management", label: "Database management & dashboards" },
       { href: "/ai-automations", label: "AI automations" },
       { href: "/email-marketing", label: "Email marketing" },
       { href: "/quotation-tracking", label: "Quotation follow-up system" },

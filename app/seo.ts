@@ -70,6 +70,12 @@ export const publicPages = {
     name: "Website design and development",
     description: "Custom website design and development for small businesses. Explore real projects, responsive design, editable content, hosting and enquiry options.",
   },
+  "/database-management": {
+    kind: "service",
+    title: `Database Management & Custom Dashboards | ${siteName}`,
+    name: "Database management, custom dashboards and internal software",
+    description: "Organise business records, replace manual spreadsheets and maintain internal software. Explore our custom dashboards and ongoing database management across India.",
+  },
   "/own-the-top-spot": {
     kind: "service",
     title: `Own the Top Spot on Google & in AI Search | ${siteName}`,
