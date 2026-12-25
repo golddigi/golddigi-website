@@ -135,6 +135,13 @@ export default function Home() {
               Choose profile management for local business information, a website for detailed services and products, or automation for repeat enquiry tasks.
             </p>
           </div>
+          <article className="mb-5 flex flex-wrap items-center justify-between gap-5 rounded-2xl bg-[#f8e4ce] p-6 sm:p-8">
+            <div className="max-w-2xl">
+              <h3 className="text-3xl font-semibold tracking-tight">Local SEO &amp; <em className="font-serif font-normal text-[#983619]">AI search</em></h3>
+              <p className="mt-3 text-base leading-relaxed">Want more enquiries from nearby customers? We work on your Google Business Profile, website and content together. Six-month minimum, billed monthly at a custom rate.</p>
+            </div>
+            <Link href="/local-seo" className="button button-orange">Explore the SEO plan <Icon name="arrow-up-right" /></Link>
+          </article>
           <div className="pathways">
             <article className="pathway pathway-local">
               <div className="pathway-number"><span>01</span><Icon name="map-pin" /></div>

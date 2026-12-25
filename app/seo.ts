@@ -70,6 +70,12 @@ export const publicPages = {
     name: "Website design and development",
     description: "Custom website design and development for small businesses. Explore real projects, responsive design, editable content, hosting and enquiry options.",
   },
+  "/local-seo": {
+    kind: "service",
+    title: `Local SEO & AI Search Services in India | ${siteName}`,
+    name: "Local SEO and AI search visibility",
+    description: "Target local enquiries with Google Business Profile optimisation, website SEO and content for AI search. Six-month minimum, billed monthly. Request a custom quote.",
+  },
   "/google-business-profile": {
     kind: "service",
     title: `Google Business Profile Optimization & Management | ${siteName}`,

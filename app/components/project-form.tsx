@@ -13,6 +13,7 @@ type ProjectFormProps = {
 };
 
 const services = [
+  "Local SEO & AI search",
   "Custom website",
   "Google Business Profile",
   "WhatsApp automation",

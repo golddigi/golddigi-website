@@ -7,6 +7,7 @@ import { siteName } from "../site-config";
 import { BrandMark, Icon } from "./icons";
 
 const links = [
+  { label: "Local SEO", href: "/local-seo" },
   { label: "Websites", href: "/websites" },
   { label: "Google Business Profile", href: "/google-business-profile" },
   { label: "AI automations", href: "/ai-automations" },
