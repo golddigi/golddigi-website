@@ -42,7 +42,7 @@ export function StructuredData({ path }: { path: PublicPagePath }) {
       "@type": "Service", "@id": `${url}#service`,
       name: page.name, serviceType: page.name, url,
       description: page.description, provider: { "@id": organizationId },
-      ...(path === "/local-seo" ? { areaServed: { "@type": "Country", name: "India" } } : {}),
+      ...(path === "/own-the-top-spot" ? { areaServed: { "@type": "Country", name: "India" } } : {}),
       ...(path === "/websites/bhiwadi"
         ? { areaServed: { "@type": "City", name: "Bhiwadi" } }
         : {}),

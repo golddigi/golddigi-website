@@ -13,7 +13,7 @@ type ProjectFormProps = {
 };
 
 const services = [
-  "Local SEO & AI search",
+  "Own the Top Spot",
   "Custom website",
   "Google Business Profile",
   "WhatsApp automation",
@@ -166,7 +166,7 @@ export function ProjectForm({ contactEmail, bookingUrl, defaultService = "Not su
             className={styles.input + " " + styles.textarea}
             id={id + "-details"}
             name="details"
-            placeholder="Tell us about your website, Google Business Profile, or a task you’d like to make easier."
+            placeholder={defaultService === "Own the Top Spot" ? "What do you sell, where do you work and who would you like to hear from?" : "Tell us about your website, Google Business Profile, or a task you’d like to make easier."}
             rows={4}
             maxLength={2000}
             required

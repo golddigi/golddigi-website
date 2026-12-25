@@ -137,10 +137,10 @@ export default function Home() {
           </div>
           <article className="mb-5 flex flex-wrap items-center justify-between gap-5 rounded-2xl bg-[#f8e4ce] p-6 sm:p-8">
             <div className="max-w-2xl">
-              <h3 className="text-3xl font-semibold tracking-tight">Local SEO &amp; <em className="font-serif font-normal text-[#983619]">AI search</em></h3>
-              <p className="mt-3 text-base leading-relaxed">Want more enquiries from nearby customers? We work on your Google Business Profile, website and content together. Six-month minimum, billed monthly at a custom rate.</p>
+              <h3 className="text-3xl font-semibold tracking-tight">Own the <em className="font-serif font-normal text-[#983619]">Top Spot</em></h3>
+              <p className="mt-3 text-base leading-relaxed">When buyers search Google or ask AI for a recommendation, will they find you? Get priority support for your website, Google Business Profile and Google Ads with a monthly retainer.</p>
             </div>
-            <Link href="/local-seo" className="button button-orange">Explore the SEO plan <Icon name="arrow-up-right" /></Link>
+            <Link href="/own-the-top-spot" className="button button-orange">See how it works <Icon name="arrow-up-right" /></Link>
           </article>
           <div className="pathways">
             <article className="pathway pathway-local">

@@ -9,7 +9,7 @@ const navigation = [
   {
     title: "Services",
     links: [
-      { href: "/local-seo", label: "Local SEO & AI search" },
+      { href: "/own-the-top-spot", label: "Own the Top Spot" },
       { href: "/websites", label: "Custom websites" },
       { href: "/websites/bhiwadi", label: "Website design in Bhiwadi" },
       { href: "/google-business-profile", label: "Google Business Profile" },
